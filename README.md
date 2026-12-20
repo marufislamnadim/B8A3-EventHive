@@ -12,11 +12,6 @@ The database supports two types of users: `attendee` and `organizer`. Both roles
 |---|---|
 |  ERD Diagram | [database ERD](https://lucid.app/lucidchart/4dc896e0-74fa-454b-9597-e6a63233e597/edit?viewport_loc=-1060%2C49%2C3516%2C1488%2C0_0&invitationId=inv_34e3e3ed-3d6e-4e79-91ef-ecd69b4e0f95) |
 |  GitHub Repository | [Apollo-Level2-B8A3](https://github.com/marufislamnadim/B8A3-EventHive) |
-|  Viva Video 1 | [Video URL 1](video-url-1) |
-|  Viva Video 2 | [Video URL 2](video-url-2) |
-|  Viva Video 3 | [Video URL 2](video-url-2) |
-|  Viva Video 4 | [Video URL 2](video-url-2) |
-
 ---
 
 

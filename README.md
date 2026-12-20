@@ -1,7 +1,4 @@
-# EventHive – Event Booking System
-
-**B8A3 · Assignment 3 · Batch 8**  
-**Database:** PostgreSQL
+# EventHive – Event & Ticket Booking Platform
 
 ## Overview
 
@@ -9,9 +6,24 @@ EventHive is a relational database design for an event booking system. It manage
 
 The database supports two types of users: `attendee` and `organizer`. Both roles can book tickets, while organizers can create and manage their own events and book events organized by others.
 
+## Important Links
+
+| Resource | Link |
+|---|---|
+|  ERD Diagram | [database ERD](https://lucid.app/lucidchart/4dc896e0-74fa-454b-9597-e6a63233e597/edit?viewport_loc=-1060%2C49%2C3516%2C1488%2C0_0&invitationId=inv_34e3e3ed-3d6e-4e79-91ef-ecd69b4e0f95) |
+|  GitHub Repository | [Apollo-Level2-B8A3](https://github.com/marufislamnadim/B8A3-EventHive) |
+|  Viva Video 1 | [Video URL 1](video-url-1) |
+|  Viva Video 2 | [Video URL 2](video-url-2) |
+|  Viva Video 3 | [Video URL 2](video-url-2) |
+|  Viva Video 4 | [Video URL 2](video-url-2) |
+
+---
+
+
 ## Database Structure
 
 The database consists of three tables:
+([Click here to view the database ERD](https://lucid.app/lucidchart/4dc896e0-74fa-454b-9597-e6a63233e597/edit?viewport_loc=-1060%2C49%2C3516%2C1488%2C0_0&invitationId=inv_34e3e3ed-3d6e-4e79-91ef-ecd69b4e0f95))
 
 ### 1. Users
 
@@ -20,7 +32,7 @@ Stores account information for attendees and organizers.
 | Column | Description |
 |---|---|
 | `id` | Primary key |
-| `name` | User's full name |
+| `name` | User's full name | 
 | `email` | Unique email address |
 | `password` | Hashed password |
 | `role` | User role (`attendee` or `organizer`), default is `attendee` |
@@ -61,6 +73,7 @@ Stores ticket booking records and their statuses.
 | `created_at` | Booking creation timestamp |
 | `updated_at` | Last update timestamp |
 
+
 ## Entity Relationships
 
 The database uses three one-to-many (1:N) relationships:
@@ -75,7 +88,7 @@ The many-to-many (M:N) relationship between users and events for attendance is r
 
 ## Database Constraints and Rules
 
-- Each table has an auto-generated primary key named `id`.
+- Each table has an auto-generated primary key(SERIAL) named `id`.
 - User email addresses must be unique.
 - All required fields are defined as `NOT NULL`.
 - User roles are restricted to `attendee` and `organizer`, with `attendee` as the default.
@@ -123,7 +136,6 @@ Calculates confirmed booking counts, total tickets sold, and revenue for events 
 
 - **PostgreSQL** – Relational database management system
 - **Lucidchart** – Entity Relationship Diagram (ERD) design
-- **SQL** – Database queries and reporting
 
 ## Project Files
 
@@ -136,4 +148,9 @@ EventHive/
 
 ## Conclusion
 
-This assignment demonstrates relational database design using PostgreSQL, including primary and foreign keys, constraints, one-to-many and many-to-many relationships, and SQL reporting techniques. The design maintains booking history and supports accurate seat availability and revenue calculations.
+This assignment demonstrates relational database design using PostgreSQL, including primary and foreign keys, constraints, one-to-many and many-to-one relationships, and Query writing techniques and logic building. The design maintains booking history and supports accurate seat availability and revenue calculations.
+
+##  Author
+
+**Md Maruf Islam**
+GitHub: [marufislamnadim](https://github.com/marufislamnadim)
